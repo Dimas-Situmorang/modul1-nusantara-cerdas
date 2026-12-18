@@ -1,14 +1,20 @@
 # Catatan prompt dan penggunaan AI
 
-Modul 1 meminta prompt AI yang digunakan dilampirkan serta kode yang tidak dapat dijelaskan tidak dimasukkan ke laporan.
+Modul 1 meminta prompt AI yang digunakan dilampirkan serta kode yang tidak dapat dijelaskan tidak dimasukkan ke laporan. Aplikasi dan laporan pada repositori ini dikerjakan dengan bantuan Codex (asisten AI OpenAI) dalam sesi pengerjaan ini.
+
+## Cakupan bantuan
+
+Codex membantu membaca instruksi modul, menyusun dan mengubah kode Flutter, meninjau hasil build dan analisis, serta menyiapkan laporan dan dokumentasi. Pengguna menyediakan modul dan memberi arahan ruang lingkup serta format. Catatan ini bukan bukti bahwa mahasiswa telah memahami seluruh kode; setiap bagian tetap perlu dipelajari dan diverifikasi oleh mahasiswa.
 
 ## Prompt kerja
 
-Permintaan implementasi yang memicu pengerjaan kode pada sesi ini:
+Prompt implementasi utama yang tersimpan verbatim pada sesi ini:
 
 > Please implement the plan.
 
-Rincian fungsional yang dikerjakan berasal dari Soal Praktikum Modul I, halaman 48–50, serta arahan pengguna untuk mulai dari Modul 1 agar hasilnya dapat diaudit. Ringkasan soal di bawah adalah acuan kerja, bukan transkrip verbatim prompt.
+Arahan lain dalam percakapan juga mengatur urutan modul, format laporan, bukti CodeSnap, tautan GitHub, dan audit. Ringkasan soal di bawah berasal dari Soal Praktikum Modul I, halaman 48–50; ringkasan tersebut bukan transkrip prompt verbatim.
+
+Catatan ini merangkum prompt implementasi utama yang dapat diidentifikasi dari sesi, bukan ekspor verbatim lengkap seluruh percakapan Codex. Jika dosen meminta seluruh prompt, lampirkan ekspor percakapan lengkap dari akun yang digunakan.
 
 ## Ringkasan acuan implementasi
 
@@ -18,7 +24,7 @@ Ringkasan prompt tugas yang menjadi acuan implementasi:
 
 Selain permintaan implementasi di atas, tidak ada prompt yang dikirim ke layanan AI eksternal. Kode dan laporan disusun di sesi Codex ini.
 
-## Bagian yang perlu dapat dijelaskan
+## Bagian yang perlu dipelajari dan dapat dijelaskan
 
 - Data pilar berada pada model PilarKota dan diberikan ke KartuPilar.
 - KartuPilar dan KepalaKota tidak menyimpan state yang berubah, sehingga menjadi StatelessWidget.

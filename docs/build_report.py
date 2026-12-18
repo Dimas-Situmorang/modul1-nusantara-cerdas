@@ -277,7 +277,7 @@ return MaterialApp(
 
     # Prompt log sebagai lampiran tambahan
     story += [section("Lampiran Tambahan: Catatan Prompt AI"),
-              p("Permintaan implementasi yang tercatat dalam percakapan: <i>“Please implement the plan.”</i> Rincian soal dan batas fungsional diambil dari Soal Praktikum Modul I, terutama halaman 48–50; laporan tidak mengklaim kalimat rekonstruksi sebagai transkrip verbatim prompt. Catatan lengkap dan ringkasan acuan implementasi disertakan pada docs/ai_prompt_log.md.")]
+              p("Kode dan laporan ini dikerjakan dengan bantuan Codex (asisten AI OpenAI) untuk membaca instruksi, menyusun dan mengubah kode Flutter, meninjau build, serta menyiapkan dokumentasi. Prompt implementasi utama yang tercatat verbatim: <i>“Please implement the plan.”</i> Catatan prompt pada docs/ai_prompt_log.md adalah ringkasan sesi, bukan ekspor verbatim lengkap. Mahasiswa perlu mempelajari dan memverifikasi kode sebelum mempresentasikannya.")]
 
     doc.build(story, onFirstPage=draw_cover, onLaterPages=draw_page)
     print(OUTPUT)
