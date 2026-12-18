@@ -54,18 +54,18 @@ class KepalaKota extends StatelessWidget {
                 Text(
                   namaKota,
                   style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                        color: Colors.white,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: -0.5,
-                      ),
+                    color: Colors.white,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: -0.5,
+                  ),
                 ),
                 const SizedBox(height: 6),
                 Text(
                   semboyan,
                   style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                        color: Colors.white.withValues(alpha: 0.88),
-                        height: 1.35,
-                      ),
+                    color: Colors.white.withValues(alpha: 0.88),
+                    height: 1.35,
+                  ),
                 ),
               ],
             ),

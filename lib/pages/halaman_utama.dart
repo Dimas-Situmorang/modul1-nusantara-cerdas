@@ -93,17 +93,14 @@ class HalamanUtama extends StatelessWidget {
                   Text(
                     'Enam Pilar Smart City',
                     style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                          fontWeight: FontWeight.w800,
-                          color: const Color(0xFF172B4D),
-                        ),
+                      fontWeight: FontWeight.w800,
+                      color: const Color(0xFF172B4D),
+                    ),
                   ),
                   const SizedBox(height: 6),
                   const Text(
                     'Pantau layanan dan inisiatif yang membangun kota.',
-                    style: TextStyle(
-                      color: Color(0xFF66758A),
-                      fontSize: 14,
-                    ),
+                    style: TextStyle(color: Color(0xFF66758A), fontSize: 14),
                   ),
                   const SizedBox(height: 16),
                   LayoutBuilder(
@@ -111,10 +108,11 @@ class HalamanUtama extends StatelessWidget {
                       final columns = constraints.maxWidth >= 900
                           ? 3
                           : constraints.maxWidth >= 560
-                              ? 2
-                              : 1;
-                      final cardHeight =
-                          constraints.maxWidth < 560 ? 126.0 : 144.0;
+                          ? 2
+                          : 1;
+                      final cardHeight = constraints.maxWidth < 560
+                          ? 126.0
+                          : 144.0;
 
                       return GridView.builder(
                         shrinkWrap: true,
@@ -144,9 +142,8 @@ class HalamanUtama extends StatelessWidget {
                   Center(
                     child: Text(
                       'Data ringkasan diperbarui melalui interaksi petugas.',
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                            color: colors.onSurfaceVariant,
-                          ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colors.onSurfaceVariant),
                       textAlign: TextAlign.center,
                     ),
                   ),

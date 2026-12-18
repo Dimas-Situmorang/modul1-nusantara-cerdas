@@ -35,9 +35,9 @@ class NusantaraCerdasApp extends StatelessWidget {
           centerTitle: false,
         ),
         textTheme: ThemeData.light().textTheme.apply(
-              bodyColor: const Color(0xFF26354D),
-              displayColor: const Color(0xFF172B4D),
-            ),
+          bodyColor: const Color(0xFF26354D),
+          displayColor: const Color(0xFF172B4D),
+        ),
       ),
       home: const HalamanUtama(),
     );

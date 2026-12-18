@@ -50,17 +50,15 @@ class KartuPilar extends StatelessWidget {
                   Text(
                     namaPilar,
                     style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.w800,
-                          color: const Color(0xFF172B4D),
-                        ),
+                      fontWeight: FontWeight.w800,
+                      color: const Color(0xFF172B4D),
+                    ),
                   ),
                   const SizedBox(height: 7),
                   Text(
                     deskripsi,
-                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                          color: const Color(0xFF66758A),
-                          height: 1.4,
-                        ),
+                    style: Theme.of(context).textTheme.bodyMedium
+                        ?.copyWith(color: const Color(0xFF66758A), height: 1.4),
                   ),
                 ],
               ),

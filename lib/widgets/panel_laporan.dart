@@ -97,11 +97,10 @@ class _PanelLaporanWargaState extends State<PanelLaporanWarga> {
                     children: [
                       Text(
                         'Laporan Warga',
-                        style:
-                            Theme.of(context).textTheme.titleLarge?.copyWith(
-                                  fontWeight: FontWeight.w800,
-                                  color: const Color(0xFF172B4D),
-                                ),
+                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                          fontWeight: FontWeight.w800,
+                          color: const Color(0xFF172B4D),
+                        ),
                       ),
                       const SizedBox(height: 3),
                       const Text(
@@ -126,10 +125,10 @@ class _PanelLaporanWargaState extends State<PanelLaporanWarga> {
                     _jumlahLaporan.toString(),
                     key: ValueKey<int>(_jumlahLaporan),
                     style: Theme.of(context).textTheme.displayMedium?.copyWith(
-                          fontWeight: FontWeight.w800,
-                          color: const Color(0xFF172B4D),
-                          height: 1,
-                        ),
+                      fontWeight: FontWeight.w800,
+                      color: const Color(0xFF172B4D),
+                      height: 1,
+                    ),
                   ),
                 ),
                 const SizedBox(width: 10),
